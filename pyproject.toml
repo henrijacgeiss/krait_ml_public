@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+
+[project]
+name = "krait_ml"
+dependencies = ["numpy", "torch", "joblib", "fire", "optuna"]
+version = "0.1.0"
+requires-python = ">=3.9"
+authors = [{ name = "Henri Geiss", email = "henri.geiss@uibk.ac.at" }]
+
+maintainers = [{ name = "Henri Geiss", email = "henri.geiss@uibk.ac.at" }]
+description = 'Repository for utilities for all kinds of ml experiments.'
+readme = "README.md"
+keywords = ["Machine Learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+aim = ["aim"]
+wandb = ["wandb"]
+all = ["aim", "wandb"]
