@@ -11,12 +11,12 @@ Basic ML utilities for building and running PyTorch experiments.
 ## Install
 
 ```bash
-uv add "krait_ml @ git+https://github.com/<your-user>/<your-repository>.git"
+uv add "krait_ml @ git+https://github.com/henrijacgeiss/krait_ml_public.git"
 ```
 
 Aim and Weights & Biases support are optional:
 
 ```bash
-uv add "krait_ml[aim] @ git+https://github.com/<your-user>/<your-repository>.git"
-uv add "krait_ml[wandb] @ git+https://github.com/<your-user>/<your-repository>.git"
+uv add "krait_ml[aim] @ git+https://github.com/henrijacgeiss/krait_ml_public.git"
+uv add "krait_ml[wandb] @ git+https://github.com/henrijacgeiss/krait_ml_public.git"
 ```
